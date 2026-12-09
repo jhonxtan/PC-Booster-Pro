@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A153A"/>
+      <stop offset="50%" stop-color="#0F1226"/>
+      <stop offset="100%" stop-color="#080914"/>
+    </linearGradient>
+
+    <!-- Border Gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="40%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#FF5722"/>
+    </linearGradient>
+
+    <!-- Rocket Body Gradient -->
+    <linearGradient id="rocketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="40%" stop-color="#E0E7FF"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+
+    <!-- Wing / Energy Gradient -->
+    <linearGradient id="wingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+
+    <!-- Flame Gradient -->
+    <linearGradient id="flameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFEB3B"/>
+      <stop offset="50%" stop-color="#FF5722"/>
+      <stop offset="100%" stop-color="#E91E63"/>
+    </linearGradient>
+
+    <!-- Outer Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Squircle Base -->
+  <rect x="24" y="24" width="464" height="464" rx="110" ry="110" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="8" filter="url(#glow)"/>
+
+  <!-- Orbital Energy Ring -->
+  <ellipse cx="256" cy="256" rx="190" ry="85" fill="none" stroke="#7C3AED" stroke-width="4" stroke-dasharray="14 10" transform="rotate(-32 256 256)" opacity="0.6"/>
+  <ellipse cx="256" cy="256" rx="180" ry="75" fill="none" stroke="#00E5FF" stroke-width="3" transform="rotate(-32 256 256)" opacity="0.4"/>
+
+  <!-- Flame / Exhaust Trail -->
+  <path d="M 175 337 C 145 375 110 420 120 440 C 140 450 185 415 223 385 Z" fill="url(#flameGrad)" opacity="0.95" filter="url(#glow)"/>
+  <path d="M 185 347 C 165 370 140 400 148 412 C 160 418 190 395 213 375 Z" fill="#FFF9C4"/>
+
+  <!-- Left Fin -->
+  <path d="M 175 275 L 125 340 C 120 355 140 365 155 355 L 205 315 Z" fill="url(#wingGrad)"/>
+
+  <!-- Right Fin -->
+  <path d="M 275 175 L 340 125 C 355 120 365 140 355 155 L 315 205 Z" fill="url(#wingGrad)"/>
+
+  <!-- Main Rocket Fuselage -->
+  <path d="M 375 137 C 350 200 310 270 230 350 C 205 335 177 307 162 282 C 242 202 312 162 375 137 Z" fill="url(#rocketGrad)"/>
+
+  <!-- Rocket Nose Tip -->
+  <path d="M 375 137 C 395 117 415 90 415 90 C 415 90 388 110 368 130 Z" fill="#00E5FF"/>
+
+  <!-- Cockpit Window -->
+  <circle cx="280" cy="232" r="28" fill="#0F1226" stroke="#00E5FF" stroke-width="5"/>
+  <circle cx="280" cy="232" r="20" fill="url(#wingGrad)"/>
+  <circle cx="274" cy="226" r="6" fill="#FFFFFF" opacity="0.8"/>
+
+  <!-- Speed Thrusters / Energy Sparks -->
+  <circle cx="395" cy="180" r="4" fill="#00E5FF" opacity="0.8"/>
+  <circle cx="330" cy="85" r="5" fill="#FFEB3B" opacity="0.9"/>
+  <circle cx="110" cy="260" r="4" fill="#7C3AED" opacity="0.7"/>
+  <circle cx="410" cy="310" r="3" fill="#00E5FF" opacity="0.6"/>
+</svg>
+

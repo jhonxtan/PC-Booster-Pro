@@ -1,0 +1,17 @@
+# Binários compilados e arquivos de terceiros
+*.exe
+*.dll
+*.pdb
+*.lock
+
+# Configurações locais e backups
+config.ini
+*.bak
+*.log
+*.tmp
+
+# Pastas de IDE / OS
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
